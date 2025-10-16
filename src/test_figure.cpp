@@ -1,54 +1,41 @@
-//
-// Created by Рустам on 15.10.2025.
-//
-
 #include <gtest/gtest.h>
 #include "pentagon.h"
-#include "hexagon.h"
-#include "octagon.h"
+#include "romb.h"
+#include "trapezoid.h"
 #include "array.h"
 
+// Pentagon — оставляем как есть
 TEST(PentagonTest, AreaCalculation) {
     std::vector<Point> points = {{0,0}, {1,0}, {1.5,0.8}, {0.5,1.3}, {-0.5,0.8}};
     Pentagon pentagon(points);
-
-    EXPECT_NEAR(pentagon.area(), 1.7, 0.1);
+    EXPECT_NEAR(pentagon.area(), 1.7, 0.01);
 }
 
 TEST(PentagonTest, CenterCalculation) {
     std::vector<Point> points = {{0,0}, {2,0}, {2,2}, {1,3}, {0,2}};
     Pentagon pentagon(points);
-
-    Point center = pentagon.center();
-    EXPECT_NEAR(center.x, 1.0, 1e-9);
-    EXPECT_NEAR(center.y, 1.4, 1e-9);
+    EXPECT_NEAR(pentagon.center().x, 1.0, 1e-9);
+    EXPECT_NEAR(pentagon.center().y, 1.4, 1e-9);
 }
 
-TEST(HexagonTest, AreaCalculation) {
-    std::vector<Point> points = {{0,0}, {1,0}, {1.5,0.87}, {1,1.73}, {0,1.73}, {-0.5,0.87}};
-    Hexagon hexagon(points);
-
-    EXPECT_NEAR(hexagon.area(), 2.598, 0.1);
+// Trapezoid
+TEST(TrapezoidTest, AreaCalculation) {
+    // Прямоугольная трапеция: (0,0), (2,0), (1.5,1), (0,1)
+    Trapezoid t({{0,0}, {2,0}, {1.5,1}, {0,1}});
+    EXPECT_NEAR(t.area(), 1.75, 0.01);
 }
 
-TEST(OctagonTest, AreaCalculation) {
-    std::vector<Point> points = {
-        {1,0}, {0.71,0.71}, {0,1}, {-0.71,0.71},
-        {-1,0}, {-0.71,-0.71}, {0,-1}, {0.71,-0.71}
-    };
-    Octagon octagon(points);
-
-    EXPECT_NEAR(octagon.area(), 2.828, 0.1);
+// Romb
+TEST(RombTest, AreaCalculation) {
+    Romb r({{0,1}, {1,0}, {0,-1}, {-1,0}});
+    EXPECT_NEAR(r.area(), 2.0, 0.01);
 }
 
+// FigureArray — исправлено
 TEST(FigureArrayTest, AddAndRemove) {
     FigureArray array;
-
-    std::vector<Point> pentPoints = {{0,0}, {1,0}, {1,1}, {0.5,1.5}, {0,1}};
-    std::vector<Point> hexPoints = {{0,0}, {1,0}, {1.5,0.87}, {1,1.73}, {0,1.73}, {-0.5,0.87}};
-
-    array.add(new Pentagon(pentPoints));
-    array.add(new Hexagon(hexPoints));
+    array.add(new Pentagon({{0,0}, {1,0}, {1,1}, {0,1}, {0.5,1.5}}));
+    array.add(new Romb({{0,1}, {1,0}, {0,-1}, {-1,0}}));
 
     EXPECT_EQ(array.size(), 2);
 
@@ -61,13 +48,9 @@ TEST(FigureArrayTest, AddAndRemove) {
 
 TEST(FigureArrayTest, TotalArea) {
     FigureArray array;
-
-    std::vector<Point> pentPoints = {{0,0}, {1,0}, {1,1}, {0.5,1.5}, {0,1}};
-    std::vector<Point> hexPoints = {{0,0}, {1,0}, {1.5,0.87}, {1,1.73}, {0,1.73}, {-0.5,0.87}};
-
-    array.add(new Pentagon(pentPoints));
-    array.add(new Hexagon(hexPoints));
+    array.add(new Trapezoid({{0,0}, {2,0}, {1.5,1}, {0,1}})); // площадь ~1.75
+    array.add(new Pentagon({{0,0}, {1,0}, {1,1}, {0,1}, {0.5,1.5}})); // площадь ~1.5
 
     double total = array.totalArea();
-    EXPECT_GT(total, 0);
+    EXPECT_NEAR(total, 2.5, 0.1);
 }

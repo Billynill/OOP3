@@ -147,13 +147,6 @@ all: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/rustam/Desktop/Учеба/OOP3/build/CMakeFiles 0
 .PHONY : all
 
-# The main codegen target
-codegen: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/rustam/Desktop/Учеба/OOP3/build/CMakeFiles /Users/rustam/Desktop/Учеба/OOP3/build//CMakeFiles/progress.marks
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 codegen
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/rustam/Desktop/Учеба/OOP3/build/CMakeFiles 0
-.PHONY : codegen
-
 # The main clean target
 clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 clean
@@ -310,33 +303,6 @@ src/figure.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/figure.cpp.s
 .PHONY : src/figure.cpp.s
 
-src/hexagon.o: src/hexagon.cpp.o
-.PHONY : src/hexagon.o
-
-# target to build an object file
-src/hexagon.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/hexagon.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/hexagon.cpp.o
-.PHONY : src/hexagon.cpp.o
-
-src/hexagon.i: src/hexagon.cpp.i
-.PHONY : src/hexagon.i
-
-# target to preprocess a source file
-src/hexagon.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/hexagon.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/hexagon.cpp.i
-.PHONY : src/hexagon.cpp.i
-
-src/hexagon.s: src/hexagon.cpp.s
-.PHONY : src/hexagon.s
-
-# target to generate assembly for a file
-src/hexagon.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/hexagon.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/hexagon.cpp.s
-.PHONY : src/hexagon.cpp.s
-
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -360,33 +326,6 @@ src/main.s: src/main.cpp.s
 src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
-
-src/octagon.o: src/octagon.cpp.o
-.PHONY : src/octagon.o
-
-# target to build an object file
-src/octagon.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/octagon.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/octagon.cpp.o
-.PHONY : src/octagon.cpp.o
-
-src/octagon.i: src/octagon.cpp.i
-.PHONY : src/octagon.i
-
-# target to preprocess a source file
-src/octagon.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/octagon.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/octagon.cpp.i
-.PHONY : src/octagon.cpp.i
-
-src/octagon.s: src/octagon.cpp.s
-.PHONY : src/octagon.s
-
-# target to generate assembly for a file
-src/octagon.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/octagon.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/octagon.cpp.s
-.PHONY : src/octagon.cpp.s
 
 src/pentagon.o: src/pentagon.cpp.o
 .PHONY : src/pentagon.o
@@ -414,6 +353,33 @@ src/pentagon.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/pentagon.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/pentagon.cpp.s
 .PHONY : src/pentagon.cpp.s
+
+src/romb.o: src/romb.cpp.o
+.PHONY : src/romb.o
+
+# target to build an object file
+src/romb.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/romb.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/romb.cpp.o
+.PHONY : src/romb.cpp.o
+
+src/romb.i: src/romb.cpp.i
+.PHONY : src/romb.i
+
+# target to preprocess a source file
+src/romb.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/romb.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/romb.cpp.i
+.PHONY : src/romb.cpp.i
+
+src/romb.s: src/romb.cpp.s
+.PHONY : src/romb.s
+
+# target to generate assembly for a file
+src/romb.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/romb.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/romb.cpp.s
+.PHONY : src/romb.cpp.s
 
 src/test_figure.o: src/test_figure.cpp.o
 .PHONY : src/test_figure.o
@@ -463,13 +429,39 @@ src/test_main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/test_main.cpp.s
 .PHONY : src/test_main.cpp.s
 
+src/trapezoid.o: src/trapezoid.cpp.o
+.PHONY : src/trapezoid.o
+
+# target to build an object file
+src/trapezoid.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/trapezoid.cpp.o
+.PHONY : src/trapezoid.cpp.o
+
+src/trapezoid.i: src/trapezoid.cpp.i
+.PHONY : src/trapezoid.i
+
+# target to preprocess a source file
+src/trapezoid.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/trapezoid.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/trapezoid.cpp.i
+.PHONY : src/trapezoid.cpp.i
+
+src/trapezoid.s: src/trapezoid.cpp.s
+.PHONY : src/trapezoid.s
+
+# target to generate assembly for a file
+src/trapezoid.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_main.dir/build.make CMakeFiles/lab03_main.dir/src/trapezoid.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lab03_tests.dir/build.make CMakeFiles/lab03_tests.dir/src/trapezoid.cpp.s
+.PHONY : src/trapezoid.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
 	@echo "... all (the default if no target is provided)"
 	@echo "... clean"
 	@echo "... depend"
-	@echo "... codegen"
 	@echo "... edit_cache"
 	@echo "... install"
 	@echo "... install/local"
@@ -489,24 +481,24 @@ help:
 	@echo "... src/figure.o"
 	@echo "... src/figure.i"
 	@echo "... src/figure.s"
-	@echo "... src/hexagon.o"
-	@echo "... src/hexagon.i"
-	@echo "... src/hexagon.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
-	@echo "... src/octagon.o"
-	@echo "... src/octagon.i"
-	@echo "... src/octagon.s"
 	@echo "... src/pentagon.o"
 	@echo "... src/pentagon.i"
 	@echo "... src/pentagon.s"
+	@echo "... src/romb.o"
+	@echo "... src/romb.i"
+	@echo "... src/romb.s"
 	@echo "... src/test_figure.o"
 	@echo "... src/test_figure.i"
 	@echo "... src/test_figure.s"
 	@echo "... src/test_main.o"
 	@echo "... src/test_main.i"
 	@echo "... src/test_main.s"
+	@echo "... src/trapezoid.o"
+	@echo "... src/trapezoid.i"
+	@echo "... src/trapezoid.s"
 .PHONY : help
 
 

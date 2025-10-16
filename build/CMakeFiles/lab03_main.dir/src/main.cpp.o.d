@@ -792,7 +792,7 @@ CMakeFiles/lab03_main.dir/src/main.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/stack.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/print \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/unistd.h \
+  /Users/rustam/Desktop/Учеба/OOP3/src/trapezoid.h \
+  /Users/rustam/Desktop/Учеба/OOP3/src/romb.h \
   /Users/rustam/Desktop/Учеба/OOP3/src/pentagon.h \
-  /Users/rustam/Desktop/Учеба/OOP3/src/hexagon.h \
-  /Users/rustam/Desktop/Учеба/OOP3/src/octagon.h \
   /Users/rustam/Desktop/Учеба/OOP3/src/array.h

@@ -3,27 +3,27 @@
 //
 
 #include "figure.h"
+#include "trapezoid.h"
+#include "romb.h"
 #include "pentagon.h"
-#include "hexagon.h"
-#include "octagon.h"
 #include "array.h"
 #include <iostream>
 #include <memory>
-#include <limits.h>
+#include <limits>
 
 int main() {
     FigureArray figures;
     int choice;
 
     do {
-        std::cout << "1. Добавить пятиугольник\n";
-        std::cout << "2. Добавить шестиугольник\n";
-        std::cout << "3. Добавить Восьмиугольник\n";
+        std::cout << "1. Добавить трапецию\n";
+        std::cout << "2. Добавить ромб\n";
+        std::cout << "3. Добавить пятиугольник\n";
         std::cout << "4. Удалить фигуру\n";
         std::cout << "5. Вывести все фигуры\n";
-        std::cout << "6. Вычислить всю область\n";
+        std::cout << "6. Вычислить общую площадь\n";
         std::cout << "7. Выход\n";
-        std::cout << "Выберите свой вариант: ";
+        std::cout << "Выберите вариант (1–7): ";
 
         if (!(std::cin >> choice)) {
             std::cin.clear();
@@ -33,74 +33,85 @@ int main() {
 
         switch (choice) {
             case 1: {
-                std::cout << "Введите 5 вершин (x y для каждой): ";
-                auto pentagon = std::make_unique<Pentagon>();
-                if (std::cin >> *pentagon) {
-                    figures.add(pentagon.release());
+                std::cout << "Введите 4 вершины трапеции (x y для каждой, всего 8 чисел): ";
+                auto fig = std::make_unique<Trapezoid>();
+                if (std::cin >> *fig) {
+                    figures.add(fig.release());
+                    std::cout << "Трапеция добавлена.\n";
                 } else {
-                    std::cout << "Ошибка ввода! Убедитесь, что ввели 10 чисел (5 пар x y).\n";
+                    std::cout << "Ошибка: введите ровно 8 чисел (4 пары x y).\n";
                     std::cin.clear();
                     std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
                 }
                 break;
             }
             case 2: {
-                std::cout << "Введите 6 вершин (x y для каждой): ";
-                auto hexagon = std::make_unique<Hexagon>();
-                if (std::cin >> *hexagon) {
-                    figures.add(hexagon.release());
+                std::cout << "Введите 4 вершины ромба (x y для каждой, всего 8 чисел): ";
+                auto fig = std::make_unique<Romb>();
+                if (std::cin >> *fig) {
+                    figures.add(fig.release());
+                    std::cout << "Ромб добавлен.\n";
                 } else {
-                    std::cout << "Ошибка ввода! Убедитесь, что ввели 12 чисел (6 пар x y).\n";
+                    std::cout << "Ошибка: введите ровно 8 чисел (4 пары x y).\n";
                     std::cin.clear();
                     std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
                 }
                 break;
             }
             case 3: {
-                std::cout << "Введите 8 вершин (x y для каждой): ";
-                auto octagon = std::make_unique<Octagon>();
-                if (std::cin >> *octagon) {
-                    figures.add(octagon.release());
+                std::cout << "Введите 5 вершин пятиугольника (x y для каждой, всего 10 чисел): ";
+                auto fig = std::make_unique<Pentagon>();
+                if (std::cin >> *fig) {
+                    figures.add(fig.release());
+                    std::cout << "Пятиугольник добавлен.\n";
                 } else {
-                    std::cout << "Ошибка ввода! Убедитесь, что ввели 16 чисел (8 пар x y).\n";
+                    std::cout << "Ошибка: введите ровно 10 чисел (5 пар x y).\n";
                     std::cin.clear();
                     std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
                 }
                 break;
             }
             case 4: {
+                if (figures.size() == 0) {
+                    std::cout << "Массив пуст. Удалять нечего.\n";
+                    break;
+                }
+                std::cout << "Введите индекс фигуры для удаления (от 0 до " << figures.size() - 1 << "): ";
                 size_t index;
-                std::cout << "Введите индекс для удаления: ";
                 if (std::cin >> index) {
                     if (index < figures.size()) {
                         figures.remove(index);
                         std::cout << "Фигура удалена.\n";
                     } else {
-                        std::cout << "Неправильный индекс.\n";
+                        std::cout << "Ошибка: индекс " << index << " вне допустимого диапазона.\n";
                     }
                 } else {
-                    std::cout << "Неверный формат индекса.\n";
+                    std::cout << "Ошибка: введите целое число.\n";
                     std::cin.clear();
                     std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
                 }
                 break;
             }
             case 5:
-                figures.printAll();
+                if (figures.size() == 0) {
+                    std::cout << "Нет фигур для отображения.\n";
+                } else {
+                    figures.printAll();
+                }
                 break;
             case 6:
-                std::cout << "Общая арена: " << figures.totalArea() << "\n";
+                std::cout << "Общая площадь всех фигур: " << figures.totalArea() << "\n";
                 break;
             case 7:
-                std::cout << "Процесс завершен!\n";
+                std::cout << "Программа завершена.\n";
                 break;
             default:
-                std::cout << "Неправильный выбор.\n";
+                if (choice != -1) {
+                    std::cout << "Неверный выбор. Введите число от 1 до 7.\n";
+                }
                 std::cin.clear();
                 std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
         }
-
-        std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
 
     } while (choice != 7);
 

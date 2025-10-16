@@ -1,6 +1,6 @@
-CMakeFiles/lab03_tests.dir/src/hexagon.cpp.o: \
-  /Users/rustam/Desktop/Учеба/OOP3/src/hexagon.cpp \
-  /Users/rustam/Desktop/Учеба/OOP3/src/hexagon.h \
+CMakeFiles/lab03_tests.dir/src/trapezoid.cpp.o: \
+  /Users/rustam/Desktop/Учеба/OOP3/src/trapezoid.cpp \
+  /Users/rustam/Desktop/Учеба/OOP3/src/trapezoid.h \
   /Users/rustam/Desktop/Учеба/OOP3/src/figure.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/iostream \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \

@@ -10,10 +10,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/rustam/Desktop/Учеба/OOP3/src/array.cpp" "CMakeFiles/lab03_main.dir/src/array.cpp.o" "gcc" "CMakeFiles/lab03_main.dir/src/array.cpp.o.d"
   "/Users/rustam/Desktop/Учеба/OOP3/src/figure.cpp" "CMakeFiles/lab03_main.dir/src/figure.cpp.o" "gcc" "CMakeFiles/lab03_main.dir/src/figure.cpp.o.d"
-  "/Users/rustam/Desktop/Учеба/OOP3/src/hexagon.cpp" "CMakeFiles/lab03_main.dir/src/hexagon.cpp.o" "gcc" "CMakeFiles/lab03_main.dir/src/hexagon.cpp.o.d"
   "/Users/rustam/Desktop/Учеба/OOP3/src/main.cpp" "CMakeFiles/lab03_main.dir/src/main.cpp.o" "gcc" "CMakeFiles/lab03_main.dir/src/main.cpp.o.d"
-  "/Users/rustam/Desktop/Учеба/OOP3/src/octagon.cpp" "CMakeFiles/lab03_main.dir/src/octagon.cpp.o" "gcc" "CMakeFiles/lab03_main.dir/src/octagon.cpp.o.d"
   "/Users/rustam/Desktop/Учеба/OOP3/src/pentagon.cpp" "CMakeFiles/lab03_main.dir/src/pentagon.cpp.o" "gcc" "CMakeFiles/lab03_main.dir/src/pentagon.cpp.o.d"
+  "/Users/rustam/Desktop/Учеба/OOP3/src/romb.cpp" "CMakeFiles/lab03_main.dir/src/romb.cpp.o" "gcc" "CMakeFiles/lab03_main.dir/src/romb.cpp.o.d"
+  "/Users/rustam/Desktop/Учеба/OOP3/src/trapezoid.cpp" "CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o" "gcc" "CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

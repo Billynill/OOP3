@@ -1,6 +1,6 @@
-CMakeFiles/lab03_tests.dir/src/octagon.cpp.o: \
-  /Users/rustam/Desktop/Учеба/OOP3/src/octagon.cpp \
-  /Users/rustam/Desktop/Учеба/OOP3/src/octagon.h \
+CMakeFiles/lab03_main.dir/src/romb.cpp.o: \
+  /Users/rustam/Desktop/Учеба/OOP3/src/romb.cpp \
+  /Users/rustam/Desktop/Учеба/OOP3/src/romb.h \
   /Users/rustam/Desktop/Учеба/OOP3/src/figure.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/iostream \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \

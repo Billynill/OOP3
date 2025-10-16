@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -isystem /Users/rustam/Desktop/Учеба/OOP3/build/_deps/googletest-src/googletest/include -isystem /Users/rustam/Desktop/Учеба/OOP3/build/_deps/googletest-src/googletest
+CXX_INCLUDES = -I/Users/rustam/Desktop/Учеба/OOP3/include -isystem /Users/rustam/Desktop/Учеба/OOP3/build/_deps/googletest-src/googletest/include -isystem /Users/rustam/Desktop/Учеба/OOP3/build/_deps/googletest-src/googletest
 
 CXX_FLAGSarm64 = -std=gnu++17 -arch arm64
 

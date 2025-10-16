@@ -854,6 +854,6 @@ CMakeFiles/lab03_tests.dir/src/test_figure.cpp.o: \
   /Users/rustam/Desktop/Учеба/OOP3/build/_deps/googletest-src/googletest/include/gtest/gtest_prod.h \
   /Users/rustam/Desktop/Учеба/OOP3/src/pentagon.h \
   /Users/rustam/Desktop/Учеба/OOP3/src/figure.h \
-  /Users/rustam/Desktop/Учеба/OOP3/src/hexagon.h \
-  /Users/rustam/Desktop/Учеба/OOP3/src/octagon.h \
+  /Users/rustam/Desktop/Учеба/OOP3/src/romb.h \
+  /Users/rustam/Desktop/Учеба/OOP3/src/trapezoid.h \
   /Users/rustam/Desktop/Учеба/OOP3/src/array.h

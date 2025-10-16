@@ -114,33 +114,33 @@ CMakeFiles/lab03_main.dir/src/pentagon.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lab03_main.dir/src/pentagon.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/rustam/Desktop/Учеба/OOP3/src/pentagon.cpp -o CMakeFiles/lab03_main.dir/src/pentagon.cpp.s
 
-CMakeFiles/lab03_main.dir/src/hexagon.cpp.o: CMakeFiles/lab03_main.dir/flags.make
-CMakeFiles/lab03_main.dir/src/hexagon.cpp.o: /Users/rustam/Desktop/Учеба/OOP3/src/hexagon.cpp
-CMakeFiles/lab03_main.dir/src/hexagon.cpp.o: CMakeFiles/lab03_main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/rustam/Desktop/Учеба/OOP3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/lab03_main.dir/src/hexagon.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lab03_main.dir/src/hexagon.cpp.o -MF CMakeFiles/lab03_main.dir/src/hexagon.cpp.o.d -o CMakeFiles/lab03_main.dir/src/hexagon.cpp.o -c /Users/rustam/Desktop/Учеба/OOP3/src/hexagon.cpp
+CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o: CMakeFiles/lab03_main.dir/flags.make
+CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o: /Users/rustam/Desktop/Учеба/OOP3/src/trapezoid.cpp
+CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o: CMakeFiles/lab03_main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/rustam/Desktop/Учеба/OOP3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o -MF CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o.d -o CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o -c /Users/rustam/Desktop/Учеба/OOP3/src/trapezoid.cpp
 
-CMakeFiles/lab03_main.dir/src/hexagon.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lab03_main.dir/src/hexagon.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/rustam/Desktop/Учеба/OOP3/src/hexagon.cpp > CMakeFiles/lab03_main.dir/src/hexagon.cpp.i
+CMakeFiles/lab03_main.dir/src/trapezoid.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lab03_main.dir/src/trapezoid.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/rustam/Desktop/Учеба/OOP3/src/trapezoid.cpp > CMakeFiles/lab03_main.dir/src/trapezoid.cpp.i
 
-CMakeFiles/lab03_main.dir/src/hexagon.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lab03_main.dir/src/hexagon.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/rustam/Desktop/Учеба/OOP3/src/hexagon.cpp -o CMakeFiles/lab03_main.dir/src/hexagon.cpp.s
+CMakeFiles/lab03_main.dir/src/trapezoid.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lab03_main.dir/src/trapezoid.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/rustam/Desktop/Учеба/OOP3/src/trapezoid.cpp -o CMakeFiles/lab03_main.dir/src/trapezoid.cpp.s
 
-CMakeFiles/lab03_main.dir/src/octagon.cpp.o: CMakeFiles/lab03_main.dir/flags.make
-CMakeFiles/lab03_main.dir/src/octagon.cpp.o: /Users/rustam/Desktop/Учеба/OOP3/src/octagon.cpp
-CMakeFiles/lab03_main.dir/src/octagon.cpp.o: CMakeFiles/lab03_main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/rustam/Desktop/Учеба/OOP3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/lab03_main.dir/src/octagon.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lab03_main.dir/src/octagon.cpp.o -MF CMakeFiles/lab03_main.dir/src/octagon.cpp.o.d -o CMakeFiles/lab03_main.dir/src/octagon.cpp.o -c /Users/rustam/Desktop/Учеба/OOP3/src/octagon.cpp
+CMakeFiles/lab03_main.dir/src/romb.cpp.o: CMakeFiles/lab03_main.dir/flags.make
+CMakeFiles/lab03_main.dir/src/romb.cpp.o: /Users/rustam/Desktop/Учеба/OOP3/src/romb.cpp
+CMakeFiles/lab03_main.dir/src/romb.cpp.o: CMakeFiles/lab03_main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/rustam/Desktop/Учеба/OOP3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/lab03_main.dir/src/romb.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lab03_main.dir/src/romb.cpp.o -MF CMakeFiles/lab03_main.dir/src/romb.cpp.o.d -o CMakeFiles/lab03_main.dir/src/romb.cpp.o -c /Users/rustam/Desktop/Учеба/OOP3/src/romb.cpp
 
-CMakeFiles/lab03_main.dir/src/octagon.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lab03_main.dir/src/octagon.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/rustam/Desktop/Учеба/OOP3/src/octagon.cpp > CMakeFiles/lab03_main.dir/src/octagon.cpp.i
+CMakeFiles/lab03_main.dir/src/romb.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lab03_main.dir/src/romb.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/rustam/Desktop/Учеба/OOP3/src/romb.cpp > CMakeFiles/lab03_main.dir/src/romb.cpp.i
 
-CMakeFiles/lab03_main.dir/src/octagon.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lab03_main.dir/src/octagon.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/rustam/Desktop/Учеба/OOP3/src/octagon.cpp -o CMakeFiles/lab03_main.dir/src/octagon.cpp.s
+CMakeFiles/lab03_main.dir/src/romb.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lab03_main.dir/src/romb.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/rustam/Desktop/Учеба/OOP3/src/romb.cpp -o CMakeFiles/lab03_main.dir/src/romb.cpp.s
 
 CMakeFiles/lab03_main.dir/src/array.cpp.o: CMakeFiles/lab03_main.dir/flags.make
 CMakeFiles/lab03_main.dir/src/array.cpp.o: /Users/rustam/Desktop/Учеба/OOP3/src/array.cpp
@@ -161,8 +161,8 @@ lab03_main_OBJECTS = \
 "CMakeFiles/lab03_main.dir/src/main.cpp.o" \
 "CMakeFiles/lab03_main.dir/src/figure.cpp.o" \
 "CMakeFiles/lab03_main.dir/src/pentagon.cpp.o" \
-"CMakeFiles/lab03_main.dir/src/hexagon.cpp.o" \
-"CMakeFiles/lab03_main.dir/src/octagon.cpp.o" \
+"CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o" \
+"CMakeFiles/lab03_main.dir/src/romb.cpp.o" \
 "CMakeFiles/lab03_main.dir/src/array.cpp.o"
 
 # External object files for target lab03_main
@@ -171,8 +171,8 @@ lab03_main_EXTERNAL_OBJECTS =
 lab03_main: CMakeFiles/lab03_main.dir/src/main.cpp.o
 lab03_main: CMakeFiles/lab03_main.dir/src/figure.cpp.o
 lab03_main: CMakeFiles/lab03_main.dir/src/pentagon.cpp.o
-lab03_main: CMakeFiles/lab03_main.dir/src/hexagon.cpp.o
-lab03_main: CMakeFiles/lab03_main.dir/src/octagon.cpp.o
+lab03_main: CMakeFiles/lab03_main.dir/src/trapezoid.cpp.o
+lab03_main: CMakeFiles/lab03_main.dir/src/romb.cpp.o
 lab03_main: CMakeFiles/lab03_main.dir/src/array.cpp.o
 lab03_main: CMakeFiles/lab03_main.dir/build.make
 lab03_main: CMakeFiles/lab03_main.dir/link.txt
